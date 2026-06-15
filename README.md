@@ -11,7 +11,7 @@ My journey in ICT and all its components has led me to develop a passion for cyb
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| Network Setup, Configuration and Troubleshooting          | <a href="https://github.com/manumurimi-secure/Networking-Essentials/blob/main/README.md">Networking Eseentials</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
 | Security Automation with Shuffle SOAR         | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
