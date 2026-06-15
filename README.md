@@ -19,7 +19,12 @@ My journey in ICT and all its components has led me to develop a passion for cyb
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab|
 
 ## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+- Cisco Networking Academy
+- Cisco Packet Tracer Labs
+- IPv4 and IPv6 Addressing Exercises
+- DHCP Configuration Labs
+- Network Testing Utilities
+- Wireless Network Simulations
 
 ### Network
 <div>
