@@ -13,7 +13,7 @@ My journey in ICT and all its components has led me to develop a passion for cyb
 |-----------------------------------------------|----------------------------|
 | Network Setup, Configuration and Troubleshooting          | <a href="https://github.com/manumurimi-secure/Networking-Essentials/blob/main/README.md">Networking Eseentials</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
+| Attacking a MySQL Database         | CISCO LABVM|
 | Incident Response Planning and Execution      | SOC Automation Lab|
 | Case Management with TheHive                  | SOC Automation Lab|
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab|
@@ -21,6 +21,7 @@ My journey in ICT and all its components has led me to develop a passion for cyb
 ## Tools
 - Cisco Networking Academy
 - Cisco Packet Tracer Labs
+- Cisco LABVM
 - IPv4 and IPv6 Addressing Exercises
 - DHCP Configuration Labs
 - Network Testing Utilities
