@@ -59,4 +59,4 @@ My journey in ICT and all its components has led me to develop a passion for cyb
 
 ## Projects
 - Detection Lab
-- SOC Automation Project
+- SQL Injection Analysis
