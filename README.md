@@ -13,7 +13,7 @@ My journey in ICT and all its components has led me to develop a passion for cyb
 |-----------------------------------------------|----------------------------|
 | Network Setup, Configuration and Troubleshooting          | <a href="https://github.com/manumurimi-secure/Networking-Essentials/blob/main/README.md">Networking Eseentials</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Attacking a MySQL Database         | CISCO LABVM|
+| SQL Injection Analysis         | <a href="https://github.com/manumurimi-secure/SQL-Injection-Analysis/blob/main/README.md">MySQL Database Attack Analysis </a>|
 | Incident Response Planning and Execution      | SOC Automation Lab|
 | Case Management with TheHive                  | SOC Automation Lab|
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab|
